@@ -1,0 +1,18 @@
+repository_type: pipeline
+
+nf_core_version: 4.2.2
+
+lint: {}
+
+template:
+  org: nf-core
+  name: shallowcnv
+  description: A pre-processing pipeline for shallow / low-pass whole genome sequencing
+    data along with a few light analysis steps. The focus is on obtaining, profiling,
+    and analyzing genomic copy-number variation.
+  author: Maxwell Douglas, Sara Potente, Branden Lynch, Luca Beltrame, Travis Blimkie,
+    Sheila Nicholson
+  version: 1.0.0dev
+  force: true
+  outdir: .
+  is_nfcore: true
